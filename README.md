@@ -7,7 +7,7 @@
 **Enterprise AI Strategy & Transformation Leader · Oracle HCM · Agentic HCM · Oracle APEX AI**
 PMP® · Oracle Cloud Project Management Certified · Bengaluru, India
 
-I have 23+ years in enterprise systems and GCC consulting, including 12+ years on Oracle Cloud / Fusion across HCM, ERP, SCM and EPM. I'm currently **Director – Digital Transformation at ERP Technologies**, where I lead Oracle Cloud implementations with full P&L ownership and run an Oracle Cloud Centre of Excellence.
+I have 23+ years in enterprise systems and GCC consulting, including 12+ years on Oracle Cloud / Fusion across HCM, ERP, SCM and EPM. I'm currently **Director – Digital Transformation at [ERP Technologies](https://www.gerptech.com/)**, where I lead Oracle Cloud implementations with full P&L ownership and run an Oracle Cloud Centre of Excellence.
 
 I'm now building with **Agentic AI and Spec-Driven Development**. My current work is the Agentic HCM Transformation: autonomous AI agents across the employee lifecycle (onboarding, recruitment, performance, learning and compensation).
 

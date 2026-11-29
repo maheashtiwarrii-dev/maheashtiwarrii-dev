@@ -20,7 +20,7 @@ I'm now building with **Agentic AI and Spec-Driven Development**. My current wor
 - each stage passes a 2-of-3 review gate;
 - every iteration is deployed to a live dev environment, with 251 automated tests on each deploy, and then to production.
 
-📄 **[Solution walkthrough (PDF, 25 slides)](Talent-Marketplace-Solution-Walkthrough.pdf)**: AI features, skills intelligence (Skills Center, Skills Advisor, Skills Nexus, Skill Dashboard, Success Profiles), the Career Advancement Command Center, the Talent Opportunity Marketplace and AI-driven project management.
+📄 **[Application walkthrough (PDF, 33 slides)](OAN-Application-Walkthrough.pdf)**: AI features and agents, skills intelligence (Skills Center, Skills Advisor, Skills Nexus, Skill Dashboard, Success Profiles, Dynamic Skills, the job competency model and the Skills Hub), the Career Advancement Command Center, the Talent Opportunity Marketplace, the coaching platform, the Contingent Worker Solution (Core HR, Time and Labor, Absence, Payroll and Talent Management) and AI-driven project management.
 
 📄 **[AI-Enabled Talent Marketplace in 3 slides (PDF)](AI-Talent-Marketplace-3-Slides.pdf)**: problem and solution, value proposition and competitive differentiators, customer traction and barriers.
 

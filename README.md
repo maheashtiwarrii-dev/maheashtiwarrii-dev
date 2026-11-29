@@ -24,6 +24,8 @@ I'm now building with **Agentic AI and Spec-Driven Development**. My current wor
 
 📄 **[AI-Enabled Talent Marketplace in 3 slides (PDF)](AI-Talent-Marketplace-3-Slides.pdf)**: problem and solution, value proposition and competitive differentiators, customer traction and barriers.
 
+🧭 **[AI-driven project management](#-ai-driven-project-management)**: the whole delivery planned, tracked and reported inside the application with an AI agent - decision records, an in-app Kanban, a 40-tab CPMAI project plan, status reports with earned value, an interactive project dashboard, the environment plan and one-step publish to dev and production.
+
 🎬 **Videos**
 - [Application walkthrough (70 seconds)](OAN-Application-Walkthrough-70s.mp4): AI matching, skills intelligence, the Career Advancement Command Center and AI-driven project management.
 - [Enterprise AI Strategy for GCCs with Oracle APEX AI (95 seconds)](Enterprise-AI-Strategy-GCC-APEX-AI.mp4): turning a Global Capability Centre into the enterprise's AI centre of gravity, with the talent marketplace as the proof point.
@@ -65,14 +67,31 @@ Platform:
 - **Profile depth.** Profiles cover tenure, experience, education, certifications, skills with self-rated levels, career status and a private CV.
 - **Testing and CI.** utPLSQL suites run on the live database, and the APEXLang source is validated in CI.
 
-**Project management, tracked inside the app with APEX AI:**
+### 🧭 AI-driven project management
 
 The whole delivery is planned, tracked and reported from inside the application itself. APEX AI (an AI agent writing APEXLang, SQL and PL/SQL alongside me) keeps every project artefact in step with the build.
 - **Every request is a decision record.** Each change request becomes a numbered decision (429 so far) and a row in the iteration log. Both link through to the requirements traceability matrix (135 requirements, 133 test cases) and the UAT plan, which are regenerated on every build.
-- **Kanban in the app.** The delivery board has 144 tasks across 16 sprints and 10 gates, sized at 305 person-days before a 20% contingency. It is loaded into the database on every deploy and shown to platform admins on a Progress page: cards by status, progress by workstream and the project credits. As of 24 Nov 2026, 98 of the 144 tasks are done.
+- **Kanban in the app.** The delivery board has 144 tasks across 16 sprints and 10 gates, sized at 305 person-days before a 20% contingency. It is loaded into the database on every deploy and shown to platform admins on a Progress page: cards by status, progress by workstream and the project credits. As of 29 Nov 2026, 98 tasks are done, 3 built, 9 in progress and 34 to do.
 - **Project plan (CPMAI).** A 40-tab plan workbook built on PMI's Cognitive Project Management for AI covers the lifecycle roadmap, RACI, RAID log, KPI dashboard, sprint capacity and performance, gate checklist, status reports and CI/CD pipeline. It is refreshed from the Kanban and published inside the app, with every tab as a web page and an Excel download.
+- **Interactive project dashboard.** Choose a stage (strategy, design, development, testing, UAT, go-live) and every tile, chart and table follows it: project status with health, urgency, complexity and risk ratings, budget left and milestones closed; task health, status and priority; phase and task timelines by WBS with days left; and risks from the RAID log by rating and likelihood.
+- **Environment plan.** 44 activities across strategy, design, development, testing, UAT and go-live in the development and production environments, with live status and links from the status reports, scope, project dashboard and UAT tabs.
+- **Status reports with earned value.** Monthly and weekly reports with schedule, cost, scope, quality, risk and resource KPIs in RAG, earned value (SPI, CPI, EAC) and the critical path to go-live, written by generators from the Kanban and the iteration log.
+- **Same-day delivery of every request.** Each request in this session - Dynamic Skills, a coaching platform, a Skills Hub, a job competency model and a Contingent Worker Solution with Core HR, Time and Labor, Absence, Payroll and Talent Management - went from decision record to commit, tests, development and production, and a refreshed plan, Kanban and dashboard on both environments.
 - **One-step publish.** A VS Code task rebuilds the plan and the Kanban, validates the app, applies the database changes with Liquibase and imports the app to dev and production, stopping at the first failed check.
 - **Quality gates on every deploy.** Offline APEXLang validation, security, link and brand checks, and 251 utPLSQL tests on the live database.
+
+**The project plan in the app (CPMAI, 40 tabs, each a web page with an Excel download):**
+
+| Area | Tabs |
+|---|---|
+| Initiation and scope | Cover · Kick off · Scope · Project Roles · Stakeholder Map · ReadMe |
+| Planning | Lifecycle Roadmap · Setup & Design Plan · Environment Plan · Gantt Chart · Project Budget · Artefact Register |
+| Governance and value | CXO Governance · Success Plan · Value Stream Map · KPI Dashboard · RACI Matrix · RAID Log |
+| Risk and recovery | Risk Profile · Best Practices · Rescue Plan |
+| Reporting | MSR · WSR · Status Report · Project Dashboard · Task Dashboard |
+| Agile delivery | Sprint Roadmap · Sprint Capacity Planner · Sprint Performance Tracker · Sprint Planner Dashboard · Board Tasks · Delivery Board · Kanban Board · Kanban Dashboard |
+| Quality and release | Gate Checklist · UAT Plan · Delivered Pages · CI-CD Pipeline · Continuous Development |
+| Adoption | Change & Adoption |
 
 **Project deliverables:**
 

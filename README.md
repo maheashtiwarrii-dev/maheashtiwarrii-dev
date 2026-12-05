@@ -9,7 +9,7 @@ PMP® · Oracle Cloud Project Management Certified · Bengaluru, India
 
 I have 23+ years in enterprise systems and GCC consulting, including 12+ years on Oracle Cloud / Fusion across HCM, ERP, SCM and EPM. I'm currently **Director – Digital Transformation at [GERP Technologies](https://www.gerptech.com/)**, where I lead Oracle Cloud implementations with full P&L ownership and run an Oracle Cloud Centre of Excellence.
 
-I'm now building with **Agentic AI and Spec-Driven Development**. My current work is the Agentic HCM Transformation: autonomous AI agents across the employee lifecycle (onboarding, recruitment, performance, learning and compensation).
+I'm now building with **Agentic AI and Spec-Driven Development**. My current work is the Agentic HCM Transformation: autonomous AI agents across the employee lifecycle (onboarding, recruitment, performance, learning and compensation), run on an [agentic HCM operating model](#-agentic-hcm-operating-model) in which agents execute within their limits and people supervise, escalate and improve.
 
 ---
 
@@ -18,13 +18,13 @@ I'm now building with **Agentic AI and Spec-Driven Development**. My current wor
 **Talent Marketplace Solution** is an AI-powered talent marketplace for a professional community of members, partner companies, mentors and trainers. It runs on Oracle APEX 26 and Oracle AI Database 26ai and was built spec-first. The process:
 - BRD → PRD → plan → APEX build;
 - each stage passes a 2-of-3 review gate;
-- every iteration is deployed to a live dev environment, with 251 automated tests on each deploy, and then to production.
+- every iteration is deployed to a live dev environment, with 258 automated tests on each deploy, and then to production.
 
 📄 **[Application walkthrough (PDF, 33 slides)](OAN-Application-Walkthrough.pdf)**: AI features and agents, skills intelligence (Skills Center, Skills Advisor, Skills Nexus, Skill Dashboard, Success Profiles, Dynamic Skills, the job competency model and the Skills Hub), the Career Advancement Command Center, the Talent Opportunity Marketplace, the coaching platform, the Contingent Worker Solution (Core HR, Time and Labor, Absence, Payroll and Talent Management) and AI-driven project management.
 
 📄 **[AI-Enabled Talent Marketplace in 3 slides (PDF)](AI-Talent-Marketplace-3-Slides.pdf)**: problem and solution, value proposition and competitive differentiators, customer traction and barriers.
 
-🧭 **[AI-driven project management](#-ai-driven-project-management)**: the whole delivery planned, tracked and reported inside the application with an AI agent - decision records, an in-app Kanban, a 40-tab CPMAI project plan, status reports with earned value, an interactive project dashboard, the environment plan and one-step publish to dev and production.
+🧭 **[AI-driven project management](#-ai-driven-project-management)**: the whole delivery planned, tracked and reported inside the application with an AI agent - decision records, an in-app Kanban, a 41-tab CPMAI project plan aligned to the operating model, status reports with earned value, an interactive project dashboard, the environment plan and one-step publish to dev and production.
 
 🎬 **Videos**
 - [Application walkthrough (70 seconds)](OAN-Application-Walkthrough-70s.mp4): AI matching, skills intelligence, the Career Advancement Command Center and AI-driven project management.
@@ -47,7 +47,7 @@ AI capabilities:
 - **Job competency model.** 69 competencies with behavioural indicators and five levels, 15 job profiles with a target level for each, and Senior Manager, Director and Senior Director competencies that senior members rate against "what this level looks like".
 - **Coaching platform.** Coaches in place of a manager, alongside mentors and an AI coach: nomination, matching on skill gaps, 30-60-90 day goals with a KPI each, coaching circles and goal sprints, competency assessment, practice scenarios, and evaluation.
 - **Skills Hub.** Skills as the red thread of the community: eight talent practices with live figures, skills supply against demand, a maturity view, community insights for admins, and a map of the AI apps (recommended and similar jobs, best and similar candidates, time to hire, best careers, best successor, dynamic skills).
-- **Contingent Worker Solution.** For members on projects, contracts and gigs: Core HR (worker record, onboarding, worker card, offboarding and rehire), Profile, Time and Labor (web clock, time cards, overtime rules, approvals, missed-punch alerts), Absence (accrual plans, balances, approvals), Payroll (pay runs, deductions, bills, wage slips) and Talent Management (goals, continuous feedback, evaluations, talent review), connected by a live hire-to-pay process flow and an HR dashboard.
+- **Contingent Worker Solution.** Hire to pay for members on projects, contracts and gigs, as a capability demo: Core HR with work structures (worker record, onboarding, worker card, offboarding and rehire), Profile, Time and Labor (web clock, time cards, overtime rules, two approval levels, transfer to payroll), Absence (plans, balances, approvals), Payroll with India Payroll (PF, ESI, PT, LWF and TDS, Form 16, challans and payroll accounting), the Labour Codes, investment declarations, Talent Management, Worker Experience, Strategic Workforce Planning and an HR Helpdesk, connected by a live hire-to-pay process flow and an HR dashboard. Expense reimbursement is being built.
 - **Responsible AI.** Each AI feature sits behind a data-protection (DPIA) gate. Answers are built from the platform's own data, members opt in to AI matching, and usage is capped per member per day and reported to admins.
 
 AI agent journey for a new member's first five days:
@@ -67,36 +67,53 @@ Platform:
 - **Profile depth.** Profiles cover tenure, experience, education, certifications, skills with self-rated levels, career status and a private CV.
 - **Testing and CI.** utPLSQL suites run on the live database, and the APEXLang source is validated in CI.
 
+### 🧩 Agentic HCM operating model
+
+The Talent Marketplace Solution and its delivery run on a five-layer operating model, from human-led processes to AI agents as active workforce participants. The business owns agent governance and outcomes, agents execute within their limits, and people supervise, escalate and improve.
+
+<p align="center"><img src="agentic-hcm-operating-model-2026-12-05.svg" width="100%" alt="Agentic HCM operating model in five layers. 05 Strategic Layer: vision, value and ROI, risk and ethics oversight. 04 Governance and Control: agent governance, responsible AI, decision rights, audit and explainability. 03 Agentic Delivery CoE: agent design, spec-driven development, knowledge and RAG, continuous improvement. 02 Delivery and Operations: process owners, human-in-the-loop supervisors, exception handling, adoption. 01 Execution Layer: AI agents and rules, human specialists and a conversational experience."></p>
+
+| Layer | How it works in the Talent Marketplace Solution |
+|---|---|
+| **05 Strategic** | Vision, objectives with live status, budget and benefit-cost ratio; a steering committee for risk and ethics |
+| **04 Governance & Control** | An agent register in which every agent has a human supervisor, an autonomy level and an escalation route; a data-protection (DPIA) gate before any AI feature reaches production; every change a decision record traced to its commit; an audit log |
+| **03 Agentic Delivery CoE** | Agents designed to the autonomy they are allowed; spec-driven development (BRD → PRD → plan → APEX build, each with a review gate); vector matching on a governed skill taxonomy; CI gates, 258 automated tests and a project plan rebuilt every morning |
+| **02 Delivery & Operations** | Process owners for membership, partners, projects and workers; managers approve time, absence, expenses and advances; an HR helpdesk with service levels and confidential grievances; adoption through change management, UAT by role and a pilot |
+| **01 Execution** | An Ask assistant on every page, five onboarding agent personas, a monthly job-board agent, matching and ranking, and rules for time, expenses and corporate cards, beside coaches, mentors, managers and helpdesk agents |
+
+- **Autonomy levels.** *Assist* (the agent answers, the person acts), *Recommend* (the agent proposes, a person decides), *Act within rules* (inside limits people set; anything outside goes to a person) and *Act and report* (a person reviews and can undo).
+- **Decision rights.** Agents check applications, post and rank roles, approve time within the rules, check expense policy and pick reports for audit. People approve members, verify partners, hire, approve exceptions, expenses and workforce plans, and decide every change to the solution. No agent can switch on an AI feature in production.
+- **One model for the whole plan.** Every project management section (all 41 plan tabs and the dashboards) is placed in the layer it serves, both in the plan and on the in-app project management pages.
+
 ### 🧭 AI-driven project management
 
 The whole delivery is planned, tracked and reported from inside the application itself. APEX AI (an AI agent writing APEXLang, SQL and PL/SQL alongside me) keeps every project artefact in step with the build.
-- **Every request is a decision record.** Each change request becomes a numbered decision (429 so far) and a row in the iteration log. Both link through to the requirements traceability matrix (135 requirements, 133 test cases) and the UAT plan, which are regenerated on every build.
-- **Kanban in the app.** The delivery board has 144 tasks across 16 sprints and 10 gates, sized at 305 person-days before a 20% contingency. It is loaded into the database on every deploy and shown to platform admins on a Progress page: cards by status, progress by workstream and the project credits. As of 29 Nov 2026, 98 tasks are done, 3 built, 9 in progress and 34 to do.
-- **Project plan (CPMAI).** A 40-tab plan workbook built on PMI's Cognitive Project Management for AI covers the lifecycle roadmap, RACI, RAID log, KPI dashboard, sprint capacity and performance, gate checklist, status reports and CI/CD pipeline. It is refreshed from the Kanban and published inside the app, with every tab as a web page and an Excel download.
+- **Every request is a decision record.** Each change request becomes a numbered decision (474 so far) and a row in the iteration log. Both link through to the requirements traceability matrix (135 requirements, 133 test cases) and the UAT plan, which are regenerated on every build.
+- **Kanban in the app.** The delivery board has 144 tasks across 16 sprints and 10 gates, sized at 305 person-days before a 20% contingency. It is loaded into the database on every deploy and shown to platform admins on a Progress page: cards by status, progress by workstream and the project credits. As of 5 Dec 2026, 98 tasks are done, 3 built, 9 in progress and 34 to do.
+- **Project plan (CPMAI).** A 41-tab plan workbook built on PMI's Cognitive Project Management for AI covers the lifecycle roadmap, RACI, RAID log, KPI dashboard, sprint capacity and performance, gate checklist, status reports and CI/CD pipeline. It is refreshed from the Kanban and published inside the app, with every tab as a web page and an Excel download, grouped by the layer of the operating model it serves.
 - **Interactive project dashboard.** Choose a stage (strategy, design, development, testing, UAT, go-live) and every tile, chart and table follows it: project status with health, urgency, complexity and risk ratings, budget left and milestones closed; task health, status and priority; phase and task timelines by WBS with days left; and risks from the RAID log by rating and likelihood.
 - **Environment plan.** 44 activities across strategy, design, development, testing, UAT and go-live in the development and production environments, with live status and links from the status reports, scope, project dashboard and UAT tabs.
 - **Status reports with earned value.** Monthly and weekly reports with schedule, cost, scope, quality, risk and resource KPIs in RAG, earned value (SPI, CPI, EAC) and the critical path to go-live, written by generators from the Kanban and the iteration log.
 - **Same-day delivery of every request.** Each request in this session - Dynamic Skills, a coaching platform, a Skills Hub, a job competency model and a Contingent Worker Solution with Core HR, Time and Labor, Absence, Payroll and Talent Management - went from decision record to commit, tests, development and production, and a refreshed plan, Kanban and dashboard on both environments.
+- **Updated every morning.** A scheduled task rebuilds the whole plan from what has been built (decision records, Kanban, tests and UAT), moves the plan version and date with it, loads it on dev and production and commits it.
 - **One-step publish.** A VS Code task rebuilds the plan and the Kanban, validates the app, applies the database changes with Liquibase and imports the app to dev and production, stopping at the first failed check.
-- **Quality gates on every deploy.** Offline APEXLang validation, security, link and brand checks, and 251 utPLSQL tests on the live database.
+- **Quality gates on every deploy.** Offline APEXLang validation, security, link and brand checks, and 258 utPLSQL tests on the live database.
 
-**The project plan in the app (CPMAI, 40 tabs, each a web page with an Excel download):**
+**The project plan in the app (CPMAI, 41 tabs, each a web page with an Excel download), grouped by operating model layer:**
 
-| Area | Tabs |
+| Layer | Tabs |
 |---|---|
-| Initiation and scope | Cover · Kick off · Scope · Project Roles · Stakeholder Map · ReadMe |
-| Planning | Lifecycle Roadmap · Setup & Design Plan · Environment Plan · Gantt Chart · Project Budget · Artefact Register |
-| Governance and value | CXO Governance · Success Plan · Value Stream Map · KPI Dashboard · RACI Matrix · RAID Log |
-| Risk and recovery | Risk Profile · Best Practices · Rescue Plan |
-| Reporting | MSR · WSR · Status Report · Project Dashboard · Task Dashboard |
-| Agile delivery | Sprint Roadmap · Sprint Capacity Planner · Sprint Performance Tracker · Sprint Planner Dashboard · Board Tasks · Delivery Board · Kanban Board · Kanban Dashboard |
-| Quality and release | Gate Checklist · UAT Plan · Delivered Pages · CI-CD Pipeline · Continuous Development |
-| Adoption | Change & Adoption |
+| 05 Strategic | Cover · Kick off · HR Operating Model · MSR · Project Dashboard · Project Budget · Lifecycle Roadmap · Success Plan · Value Stream Map · KPI Dashboard |
+| 04 Governance & Control | Stakeholder Map · Risk Profile · Best Practices · Rescue Plan · Project Roles · CXO Governance · RACI Matrix · RAID Log · Artefact Register · Gate Checklist |
+| 03 Agentic Delivery CoE | Scope · ReadMe · Setup & Design Plan · Environment Plan · CI-CD Pipeline · Continuous Development |
+| 02 Delivery & Operations | WSR · Gantt Chart · Change & Adoption · Sprint Capacity Planner · Sprint Performance Tracker · Sprint Roadmap · UAT Plan · Sprint Planner Dashboard · Status Report |
+| 01 Execution | Task Dashboard · Board Tasks · Delivery Board · Kanban Board · Kanban Dashboard · Delivered Pages |
 
 **Project deliverables:**
 
 | Deliverable | What it contains |
 |---|---|
+| HR operating model | Five layers from strategy to execution, the agent register with autonomy levels and human supervisors, decision rights, how each layer is governed through the plan, and its KPIs |
 | Project kick-off | Agenda, objectives and success statement, scope, risks, constraints, approach, governance with risk and issue thresholds, team, timeline and milestones, security and compliance, deliverable acceptance |
 | Status reports (MSR and WSR) | Schedule, cost, scope, quality, risk and resource KPIs with RAG, earned value (SPI, CPI, EAC), budget, stakeholders and, weekly, the critical path to go-live |
 | Project budget | Total budget with contingency, labour, PERT estimate, risk reserve by expected monetary value, cost variance, CPI, EAC, benefit-cost ratio, by sprint and to date |

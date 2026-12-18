@@ -24,7 +24,9 @@ I'm now building with **Agentic AI and Spec-Driven Development**. My current wor
 
 📄 **[AI-Enabled Talent Marketplace in 3 slides (PDF)](AI-Talent-Marketplace-3-Slides.pdf)**: problem and solution, value proposition and competitive differentiators, customer traction and barriers.
 
-🧭 **[AI-driven project management](#-ai-driven-project-management)**: the whole delivery planned, tracked and reported inside the application with an AI agent - decision records, an in-app Kanban, a 41-tab CPMAI project plan aligned to the operating model, status reports with earned value, an interactive project dashboard, the environment plan and one-step publish to dev and production.
+🧭 **[AI-driven project management](#-ai-driven-project-management)**: the whole delivery planned, tracked and reported inside the application with an AI agent - decision records, an in-app Kanban, a 42-tab CPMAI project plan aligned to the operating model, status reports with earned value, an interactive project dashboard, the environment plan and one-step publish to dev and production.
+
+🤖 **[AI strategy](AI-Strategy.md)**: the data analytics and AI strategy of the solution - four data pillars, six key technologies, data and AI maturity now and target, objectives and KPIs, 25 AI use cases built, 8 initiatives ranked by value and feasibility with their business cases, delivery and change management.
 
 🎬 **Videos**
 - [Application walkthrough (70 seconds)](OAN-Application-Walkthrough-70s.mp4): AI matching, skills intelligence, the Career Advancement Command Center and AI-driven project management.
@@ -83,14 +85,27 @@ The Talent Marketplace Solution and its delivery run on a five-layer operating m
 
 - **Autonomy levels.** *Assist* (the agent answers, the person acts), *Recommend* (the agent proposes, a person decides), *Act within rules* (inside limits people set; anything outside goes to a person) and *Act and report* (a person reviews and can undo).
 - **Decision rights.** Agents check applications, post and rank roles, approve time within the rules, check expense policy and pick reports for audit. People approve members, verify partners, hire, approve exceptions, expenses and workforce plans, and decide every change to the solution. No agent can switch on an AI feature in production.
-- **One model for the whole plan.** Every project management section (all 41 plan tabs and the dashboards) is placed in the layer it serves, both in the plan and on the in-app project management pages.
+- **One model for the whole plan.** Every project management section (all 42 plan tabs and the dashboards) is placed in the layer it serves, both in the plan and on the in-app project management pages.
+
+### 🤖 AI strategy
+
+The Talent Marketplace Solution follows a data analytics and AI strategy, kept as one tab of the project plan and rebuilt every morning from what has been built. **[Read the full AI strategy →](AI-Strategy.md)**
+
+| Part | In the Talent Marketplace Solution |
+|---|---|
+| **Data analytics strategy** | Business strategy from four goals (reconnect, re-engage, re-hire, self-serve); data maturity 2.6 now, 3.8 target (levels 1–5); vision, mission and values; five objectives with KPIs; team and budget, with a production run cost of zero; guiding principles |
+| **4 pillars** | Data management & infrastructure · Data governance & compliance (with a governance charter) · Analytics tools & techniques (with a tool-selection matrix) · Data-driven organization: 27 items, each with how it is done and its status |
+| **AI strategy** | AI essentials; AI maturity 2.8 now, 3.8 target; the vision "AI that helps every member find the next right person, role or skill, with people always deciding"; six objectives with KPIs; AI team and budget; seven guiding principles (people decide, opt-in, explainable, DPIA before production, supervised agents, free services on production) |
+| **Key technologies** | AI data center (rented, never built) · machine learning (ranking and matching) · deep learning (embeddings) · generative AI, chatbots, NLP and prompt engineering (on dev until its DPIA) · AGI (watch only) · cloud computing (free tier) |
+| **Use cases and initiatives** | 25 AI features and agents built; 8 new initiatives ranked by value × feasibility, each with a business case |
+| **Delivery and change** | Prioritisation, roadmap, governance, dashboards, agile with design thinking and CPMAI gates, continuous improvement and lessons learnt; change management, communication and stakeholder engagement |
 
 ### 🧭 AI-driven project management
 
 The whole delivery is planned, tracked and reported from inside the application itself. APEX AI (an AI agent writing APEXLang, SQL and PL/SQL alongside me) keeps every project artefact in step with the build.
 - **Every request is a decision record.** Each change request becomes a numbered decision (474 so far) and a row in the iteration log. Both link through to the requirements traceability matrix (135 requirements, 133 test cases) and the UAT plan, which are regenerated on every build.
 - **Kanban in the app.** The delivery board has 144 tasks across 16 sprints and 10 gates, sized at 305 person-days before a 20% contingency. It is loaded into the database on every deploy and shown to platform admins on a Progress page: cards by status, progress by workstream and the project credits. As of 5 Dec 2026, 98 tasks are done, 3 built, 9 in progress and 34 to do.
-- **Project plan (CPMAI).** A 41-tab plan workbook built on PMI's Cognitive Project Management for AI covers the lifecycle roadmap, RACI, RAID log, KPI dashboard, sprint capacity and performance, gate checklist, status reports and CI/CD pipeline. It is refreshed from the Kanban and published inside the app, with every tab as a web page and an Excel download, grouped by the layer of the operating model it serves.
+- **Project plan (CPMAI).** A 42-tab plan workbook built on PMI's Cognitive Project Management for AI covers the lifecycle roadmap, RACI, RAID log, KPI dashboard, sprint capacity and performance, gate checklist, status reports and CI/CD pipeline. It is refreshed from the Kanban and published inside the app, with every tab as a web page and an Excel download, grouped by the layer of the operating model it serves.
 - **Interactive project dashboard.** Choose a stage (strategy, design, development, testing, UAT, go-live) and every tile, chart and table follows it: project status with health, urgency, complexity and risk ratings, budget left and milestones closed; task health, status and priority; phase and task timelines by WBS with days left; and risks from the RAID log by rating and likelihood.
 - **Environment plan.** 44 activities across strategy, design, development, testing, UAT and go-live in the development and production environments, with live status and links from the status reports, scope, project dashboard and UAT tabs.
 - **Status reports with earned value.** Monthly and weekly reports with schedule, cost, scope, quality, risk and resource KPIs in RAG, earned value (SPI, CPI, EAC) and the critical path to go-live, written by generators from the Kanban and the iteration log.
@@ -99,11 +114,11 @@ The whole delivery is planned, tracked and reported from inside the application 
 - **One-step publish.** A VS Code task rebuilds the plan and the Kanban, validates the app, applies the database changes with Liquibase and imports the app to dev and production, stopping at the first failed check.
 - **Quality gates on every deploy.** Offline APEXLang validation, security, link and brand checks, and 258 utPLSQL tests on the live database.
 
-**The project plan in the app (CPMAI, 41 tabs, each a web page with an Excel download), grouped by operating model layer:**
+**The project plan in the app (CPMAI, 42 tabs, each a web page with an Excel download), grouped by operating model layer:**
 
 | Layer | Tabs |
 |---|---|
-| 05 Strategic | Cover · Kick off · HR Operating Model · MSR · Project Dashboard · Project Budget · Lifecycle Roadmap · Success Plan · Value Stream Map · KPI Dashboard |
+| 05 Strategic | Cover · Kick off · HR Operating Model · AI Strategy · MSR · Project Dashboard · Project Budget · Lifecycle Roadmap · Success Plan · Value Stream Map · KPI Dashboard |
 | 04 Governance & Control | Stakeholder Map · Risk Profile · Best Practices · Rescue Plan · Project Roles · CXO Governance · RACI Matrix · RAID Log · Artefact Register · Gate Checklist |
 | 03 Agentic Delivery CoE | Scope · ReadMe · Setup & Design Plan · Environment Plan · CI-CD Pipeline · Continuous Development |
 | 02 Delivery & Operations | WSR · Gantt Chart · Change & Adoption · Sprint Capacity Planner · Sprint Performance Tracker · Sprint Roadmap · UAT Plan · Sprint Planner Dashboard · Status Report |
@@ -113,6 +128,7 @@ The whole delivery is planned, tracked and reported from inside the application 
 
 | Deliverable | What it contains |
 |---|---|
+| AI strategy | Data analytics strategy and its four pillars, AI strategy and its six key technologies, maturity now and target, objectives and KPIs, use cases, initiatives ranked by value and feasibility, business cases, delivery and change ([read it](AI-Strategy.md)) |
 | HR operating model | Five layers from strategy to execution, the agent register with autonomy levels and human supervisors, decision rights, how each layer is governed through the plan, and its KPIs |
 | Project kick-off | Agenda, objectives and success statement, scope, risks, constraints, approach, governance with risk and issue thresholds, team, timeline and milestones, security and compliance, deliverable acceptance |
 | Status reports (MSR and WSR) | Schedule, cost, scope, quality, risk and resource KPIs with RAG, earned value (SPI, CPI, EAC), budget, stakeholders and, weekly, the critical path to go-live |
